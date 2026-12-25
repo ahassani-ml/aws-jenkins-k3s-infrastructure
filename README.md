@@ -1,6 +1,6 @@
 # AWS Jenkins + K3s infrastructure
 
-Terraform and Ansible code that builds a small CI/CD environment on AWS: one Jenkins server and a two-node K3s (Kubernetes) cluster. It was made to deploy [my portfolio site](https://github.com/DOWNLOAD-it/portfolio), whose Jenkinsfile runs on this setup.
+Terraform and Ansible code that builds a small CI/CD environment on AWS: one Jenkins server and a two-node K3s (Kubernetes) cluster. It was made to deploy [my portfolio site](https://github.com/ahassani-ml/portfolio), whose Jenkinsfile runs on this setup.
 
 ## What it creates
 
